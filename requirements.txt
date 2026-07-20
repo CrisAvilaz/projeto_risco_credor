@@ -1,0 +1,2 @@
+Use o seguinte comando para instalar as bibliotecas necessárias listadas no arquivo requirements.txt:
+pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn jupyter
